@@ -1,21 +1,4 @@
-# React + TypeScript + Vite + shadcn/ui
+# Photo Atlaser
 
-This is a template for a new Vite project with React, TypeScript, and shadcn/ui.
-
-## Adding components
-
-To add components to your app, run the following command:
-
-```bash
-npx shadcn@latest add button
-```
-
-This will place the ui components in the `src/components` directory.
-
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button"
-```
+A simple vibecoded tool to collect images into atlases.
+This was written to help curate images and generate the atlas textures used for photo carousels in the [CDJN VRChat world](https://vrchat.com/home/content/worlds/wrld_29953fd5-5b8c-4783-b377-5c3913830512/edit).
